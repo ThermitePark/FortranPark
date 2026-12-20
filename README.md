@@ -50,7 +50,7 @@ problems/
 grader/              # one grader for every problem
 ```
 
-`problems/` holds every problem, from the basics up to classic C++ algorithm problems, each in its own `problem#` folder and solved in Fortran 77. A single grader in `grader/` grades all of them.
+`problems/` holds every problem, from the basics up to classic C, Python algorithm problems, each in its own `problem#` folder and solved in Fortran 77. A single grader in `grader/` grades all of them.
 
 ## Fortran 77 traits to get used to
 
@@ -70,4 +70,4 @@ Learn its syntax and mindset by porting algorithms, then read and fix legacy CFD
 
 | # | Problem | Topic | Status |
 |---|---|---|---|
-| 001 | Two Sum | Array | ⬜ |
+
