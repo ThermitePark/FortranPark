@@ -76,19 +76,19 @@ Learn its syntax and mindset by porting algorithms, then read and fix legacy CFD
 | [0](problem0/README.md) | Program structure | Sum of three integers: `PROGRAM`, column rules, `FORMAT` | Solved |
 | [1](problem1/README.md) | Variable declarations | Area of a circle: data types, `PARAMETER` | Solved |
 | [2](problem2/README.md) | Arithmetic | Quotient, remainder and real division: `MOD`, `**`, `REAL` | Solved |
-| [3](problem3/README.md) | Conditionals | Laminar or turbulent flow: `IF`, `.LT.`, `.OR.` | Ready |
-| [4](problem4/README.md) | Loops | Sum, average, max and min: `DO` / `CONTINUE` | Ready |
-| [5](problem5/README.md) | Nested loops | Multiplication table: nested `DO`, aligned output | Ready |
-| [6](problem6/README.md) | Loops with `GOTO` | Greatest common divisor: a `while` loop from `IF` and `GOTO` | Ready |
-| 7 | 1D arrays | Mean and standard deviation: array declaration, `SQRT` | Planned |
-| 8 | 2D arrays | Matrix multiplication: column-major order, implied `DO` | Planned |
-| 9 | Strings | Palindrome check: substrings `S(I:I)`, `LEN` | Planned |
+| [3](problem3/README.md) | Conditionals | Laminar or turbulent flow: `IF`, `.LT.`, `.OR.` | Solved |
+| [4](problem4/README.md) | Loops | Sum, average, max and min: `DO` / `CONTINUE` | Solved |
+| [5](problem5/README.md) | Nested loops | Multiplication table: nested `DO`, aligned output | Solved |
+| [6](problem6/README.md) | Loops with `GOTO` | Greatest common divisor: a `while` loop from `IF` and `GOTO` | Solved |
+| [7](problem7/README.md) | 1D arrays | Mean and standard deviation: array declaration, `SQRT` | Solved |
+| [8](problem8/README.md) | 2D arrays | Matrix multiplication: column-major order, implied `DO` | Ready |
+| [9](problem9/README.md) | Strings | Palindrome check: substrings `S(I:I)`, `LEN` | Ready |
 
 ### Stage 2: Subprograms and legacy features
 
 | # | Topic | Problem | Status |
 |---|---|---|---|
-| 10 | `FUNCTION` | Prime check: writing functions, return values | Planned |
+| [10](problem10/README.md) | `FUNCTION` | Prime check: writing functions, return values | Ready |
 | 11 | `SUBROUTINE` | Swapping values and arrays: `CALL`, pass by reference | Planned |
 | 12 | `COMMON` blocks | Shared material properties: global data, `BLOCK DATA` | Planned |
 | 13 | File I/O | Reading and writing a grid file: `OPEN`, `END=` | Planned |
